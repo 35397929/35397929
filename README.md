@@ -5,9 +5,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://35397929.github.io/"><strong>个人作品集 ↗</strong></a>　·　
-  <a href="#经历速览">经历速览</a>　·　
-  <a href="https://35397929.github.io/life-reset-preview/">体验工作台 ↗</a>　·　
+  <a href="https://35397929.github.io/"><strong>🌐 个人作品集主页 ↗</strong></a>　·　
+  <a href="https://35397929.github.io/resume/"><strong>📄 在线标准简历 (支持打印 PDF) ↗</strong></a>　·　
+  <a href="https://35397929.github.io/projects/"><strong>🗂️ 全部 22 项工程项目 ↗</strong></a>　·　
   <a href="mailto:oyyhqaz@163.com">oyyhqaz@163.com</a>
 </p>
 
@@ -23,18 +23,18 @@
 
 用两条苏格拉底式提问路径，帮用户从回顾过去走到制订行动计划。新用户可直接试聊三轮，之后可使用卡密或自己的 API Key。也可以单独使用 [开源 Skill](https://github.com/35397929/life-reset-coach)。
 
-**[词元涌现 ↗](https://cyyx.whzr.cn/)　/　企业 AI 产品展示与跟进**
+**[词元涌现 ↗](https://cyyx.whzr.cn/)　/　企业 AI 产品展示与跟进（[静态预览站 ↗](https://35397929.github.io/ciyuan-preview/)）**
 
 访客可以操作三个行业工作台，了解 AI 如何参与具体业务。提交需求后，Node.js 服务将线索整理成飞书卡片，交给业务团队跟进。
 
 <details>
-<summary><strong>更多工程实践</strong>　视频生产、吉他学习与硬件交互</summary>
+<summary><strong>更多线上体验与工程实践</strong>　视频确定性渲染、混音试听台、吉他学习工作台与硬件交互</summary>
 
-- **视频生产**　把剪辑流程拆成 7 套可复用的画面母版，用 Python 和 FFmpeg 串起语音对齐、逐帧渲染、混音和定时发布。
-- **弦习**　从长视频里检索吉他课程片段。回答附带原片时间戳，点击就能回到示范位置，循环练习难点。
-- **硬件交互**　ESP32-S3 支持按键和离线语音唤醒，用六种灯光状态反馈处理进度。
+- **视频确定性渲染与自动发布**　把剪辑流程拆成 7 套 `window.__seek(t)` 画面母版，用 Python 和 FFmpeg 串起语音对齐、吸气声切除、混音和定时发布（[在线混音试听台 ↗](https://35397929.github.io/bgm-audition-siwen/) · [技术手记 ↗](https://35397929.github.io/blog/deterministic-video-rendering/)）。
+- **弦习 · 电吉他 AI 学习工作台**　从数小时长视频里检索课程片段，回答附带原片时间戳与 AB 循环，双向同步 Obsidian 笔记库（56 项自动测试通过）。
+- **软硬件与创意交互**　ESP32-S3 按键离线语音唤醒与六态灯光回传；小红书五步图文复刻工作台；微信群多群订货自动归并引擎；以及单文件物理交互小游戏 [Pelican Bike 在线试玩 ↗](https://35397929.github.io/pelican-bike/)（[源码 ↗](https://github.com/35397929/pelican-bike)）。
 
-[浏览完整项目集 ↗](https://35397929.github.io/projects/)
+[浏览完整 22 项项目集 ↗](https://35397929.github.io/projects/)
 
 </details>
 
