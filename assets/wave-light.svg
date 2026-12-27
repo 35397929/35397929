@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="鹊弦余音">
+  <path d="M 40 34 Q 300 18, 600 34 T 1160 34" fill="none" stroke="#B07022" stroke-opacity="0.32" stroke-width="1.3">
+    <animate attributeName="d" values="M 40 34 Q 300 16, 600 34 T 1160 34;M 40 34 Q 300 50, 600 34 T 1160 34;M 40 34 Q 300 16, 600 34 T 1160 34" dur="4.2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 120 34 Q 420 48, 600 34 T 1080 34" fill="none" stroke="#C24B25" stroke-opacity="0.20" stroke-width="1">
+    <animate attributeName="d" values="M 120 34 Q 420 50, 600 34 T 1080 34;M 120 34 Q 420 18, 600 34 T 1080 34;M 120 34 Q 420 50, 600 34 T 1080 34" dur="3.4s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="600" cy="34" r="3.5" fill="#B07022">
+    <animate attributeName="cx" values="180;1020;180" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <text x="600" y="68" text-anchor="middle" fill="#7D8290" font-family="ui-monospace, Georgia, 'Noto Serif SC', serif" font-size="12" letter-spacing="3.5">✦   鹊 弦   ·   Q U E X I A N   ✦</text>
+</svg>

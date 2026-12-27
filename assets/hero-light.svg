@@ -1,75 +1,133 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="欧阳宇豪 Quexian - Agent 应用开发与全栈 AI 应用工程师">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="鹊弦 Quexian">
   <defs>
-    <linearGradient id="bgL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FAF8F3"/>
-      <stop offset="60%" stop-color="#F4EFE4"/>
-      <stop offset="100%" stop-color="#EFE8DA"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFBF7"/>
+      <stop offset="55%" stop-color="#F4EFE4"/>
+      <stop offset="100%" stop-color="#EBE3D3"/>
     </linearGradient>
-    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#B85024"/>
-      <stop offset="100%" stop-color="#A8741A"/>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B85928"/>
+      <stop offset="55%" stop-color="#9E6B1E"/>
+      <stop offset="100%" stop-color="#C24B25"/>
     </linearGradient>
-    <pattern id="gridL" width="32" height="32" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#18181B" fill-opacity="0.08"/>
+    <radialGradient id="nebulaR" cx="80%" cy="42%" r="44%">
+      <stop offset="0%" stop-color="#9E6B1E" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#C24B25" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#9E6B1E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaL" cx="16%" cy="20%" r="42%">
+      <stop offset="0%" stop-color="#4F7CAC" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#4F7CAC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moonGrad" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#F3D59B" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#DF9E55" stop-opacity="0.12"/>
+    </linearGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#18191E" fill-opacity="0.065"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="340" rx="20" fill="url(#bgL)"/>
-  <rect width="1200" height="340" rx="20" fill="url(#gridL)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="19.25" fill="none" stroke="#18181B" stroke-opacity="0.12" stroke-width="1.5"/>
+  <!-- Canvas -->
+  <rect width="1200" height="380" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="22" fill="url(#dots)"/>
+  <rect width="1200" height="380" rx="22" fill="url(#nebulaR)"/>
+  <rect width="1200" height="380" rx="22" fill="url(#nebulaL)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="21.25" fill="none" stroke="#18191E" stroke-opacity="0.12" stroke-width="1.5"/>
 
-  <!-- Top Status Pill -->
-  <rect x="48" y="38" width="336" height="30" rx="15" fill="#E6F5EE" stroke="#1F7A54" stroke-opacity="0.3"/>
-  <circle cx="66" cy="53" r="4.5" fill="#1F7A54">
-  </circle>
-  <text x="80" y="58" fill="#14593C" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">OPEN TO AGENT &amp; AI ENGINEERING ROLES</text>
+  <circle cx="88" cy="48" r="1.3" fill="#B85928" opacity="0.38"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="3.1s" repeatCount="indefinite"/></circle>
+  <circle cx="210" cy="72" r="1.0" fill="#B85928" opacity="0.38"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="4.2s" repeatCount="indefinite"/></circle>
+  <circle cx="390" cy="44" r="1.5" fill="#B85928" opacity="0.38"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle cx="520" cy="88" r="1.1" fill="#B85928" opacity="0.38"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="3.7s" repeatCount="indefinite"/></circle>
+  <circle cx="640" cy="52" r="1.6" fill="#B85928" opacity="0.38"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="4.6s" repeatCount="indefinite"/></circle>
+  <circle cx="745" cy="112" r="1.2" fill="#B85928" opacity="0.38"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="3.3s" repeatCount="indefinite"/></circle>
+  <circle cx="810" cy="46" r="1.8" fill="#B85928" opacity="0.38"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="2.9s" repeatCount="indefinite"/></circle>
+  <circle cx="1085" cy="58" r="1.4" fill="#B85928" opacity="0.38"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="3.9s" repeatCount="indefinite"/></circle>
+  <circle cx="1140" cy="128" r="1.1" fill="#B85928" opacity="0.38"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="4.4s" repeatCount="indefinite"/></circle>
+  <circle cx="690" cy="210" r="1.3" fill="#B85928" opacity="0.38"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="3.5s" repeatCount="indefinite"/></circle>
+  <circle cx="1060" cy="275" r="1.5" fill="#B85928" opacity="0.38"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="2.7s" repeatCount="indefinite"/></circle>
+  <circle cx="585" cy="156" r="1.0" fill="#B85928" opacity="0.38"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="4.1s" repeatCount="indefinite"/></circle>
 
-  <!-- Cinnabar Seal -->
-  <rect x="398" y="38" width="96" height="30" rx="6" fill="#FCEEE9" stroke="#C04524" stroke-opacity="0.5"/>
-  <text x="446" y="57" text-anchor="middle" fill="#AC2E12" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">独立开发</text>
+  <!-- 6 Vibrating Guitar Strings -->
+  <path d="M 0 296 C 380 278, 820 276, 1200 262" fill="none" stroke="#A86C28" stroke-opacity="0.14" stroke-width="0.75"><animate attributeName="d" values="M 0 296 C 380 278, 820 276, 1200 262;M 0 296 C 380 283, 820 271, 1200 262;M 0 296 C 380 278, 820 276, 1200 262" dur="3.20s" repeatCount="indefinite"/></path>
+  <path d="M 0 307 C 380 297, 820 283, 1200 275" fill="none" stroke="#A86C28" stroke-opacity="0.20" stroke-width="0.91"><animate attributeName="d" values="M 0 307 C 380 297, 820 283, 1200 275;M 0 307 C 380 302, 820 278, 1200 275;M 0 307 C 380 297, 820 283, 1200 275" dur="3.65s" repeatCount="indefinite"/></path>
+  <path d="M 0 318 C 380 300, 820 302, 1200 288" fill="none" stroke="#A86C28" stroke-opacity="0.25" stroke-width="1.07"><animate attributeName="d" values="M 0 318 C 380 300, 820 302, 1200 288;M 0 318 C 380 305, 820 297, 1200 288;M 0 318 C 380 300, 820 302, 1200 288" dur="4.10s" repeatCount="indefinite"/></path>
+  <path d="M 0 329 C 380 319, 820 309, 1200 301" fill="none" stroke="#A86C28" stroke-opacity="0.31" stroke-width="1.23"><animate attributeName="d" values="M 0 329 C 380 319, 820 309, 1200 301;M 0 329 C 380 324, 820 304, 1200 301;M 0 329 C 380 319, 820 309, 1200 301" dur="4.55s" repeatCount="indefinite"/></path>
+  <path d="M 0 340 C 380 322, 820 328, 1200 314" fill="none" stroke="#A86C28" stroke-opacity="0.36" stroke-width="1.39"><animate attributeName="d" values="M 0 340 C 380 322, 820 328, 1200 314;M 0 340 C 380 327, 820 323, 1200 314;M 0 340 C 380 322, 820 328, 1200 314" dur="5.00s" repeatCount="indefinite"/></path>
+  <path d="M 0 351 C 380 341, 820 335, 1200 327" fill="none" stroke="#A86C28" stroke-opacity="0.42" stroke-width="1.55"><animate attributeName="d" values="M 0 351 C 380 341, 820 335, 1200 327;M 0 351 C 380 346, 820 330, 1200 327;M 0 351 C 380 341, 820 335, 1200 327" dur="5.45s" repeatCount="indefinite"/></path>
 
-  <!-- Main Name & Role -->
-  <text x="48" y="128" fill="#16171A" font-family="'Noto Serif SC','Songti SC','PingFang SC','Microsoft YaHei',serif" font-size="46" font-weight="700" letter-spacing="1">欧阳宇豪</text>
-  <text x="252" y="126" fill="url(#amberGrad)" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="30" font-weight="600">/ Quexian</text>
+  <!-- Right Celestial Soundhole / Lunar Astrolabe & Origami Magpie (鹊) -->
+  <g transform="translate(945, 174)">
+    <!-- Outer Rotating Astrolabe Dashed Ring -->
+    <g>
+      <circle cx="0" cy="0" r="134" fill="none" stroke="#A87424" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 9"/>
+      <circle cx="0" cy="-134" r="3" fill="#B85928"/>
+      <circle cx="134" cy="0" r="2.2" fill="#C24B25"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+    </g>
+    <!-- Counter-rotating Fine Harmonic Ring -->
+    <g>
+      <circle cx="0" cy="0" r="106" fill="none" stroke="#A87424" stroke-opacity="0.34" stroke-width="1.2" stroke-dasharray="48 14 12 14"/>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="34s" repeatCount="indefinite"/>
+    </g>
+    <!-- Glowing Moon / Acoustic Soundhole Core -->
+    <circle cx="0" cy="0" r="78" fill="url(#moonGrad)" stroke="#A87424" stroke-opacity="0.38" stroke-width="1"/>
+    <!-- Vertical Acoustic Soundhole Rosette Chords -->
+    <line x1="-22" y1="-74" x2="-22" y2="74" stroke="#A87424" stroke-opacity="0.18" stroke-width="0.9"/>
+    <line x1="-8" y1="-77" x2="-8" y2="77" stroke="#A87424" stroke-opacity="0.22" stroke-width="0.9"/>
+    <line x1="6" y1="-77" x2="6" y2="77" stroke="#A87424" stroke-opacity="0.22" stroke-width="0.9"/>
+    <line x1="20" y1="-74" x2="20" y2="74" stroke="#A87424" stroke-opacity="0.18" stroke-width="0.9"/>
 
-  <text x="48" y="168" fill="#A84A20" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="1.2">Agent 应用开发工程师  ·  全栈 AI Builder</text>
-
-  <!-- Editorial Divider -->
-  <line x1="48" y1="190" x2="640" y2="190" stroke="#18181B" stroke-opacity="0.12" stroke-width="1"/>
-
-  <!-- Narrative Bio -->
-  <text x="48" y="224" fill="#464A54" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif" font-size="17">从单条播放 <tspan fill="#16171A" font-weight="700">3000 万+</tspan> 的短视频，到 <tspan fill="#16171A" font-weight="700">国家电网、中车产投</tspan> 的 AI 内训，</text>
-  <text x="48" y="252" fill="#464A54" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif" font-size="17">我用 <tspan fill="#A84A20" font-weight="700">TypeScript 和 Python</tspan> 把现场反复遇到的问题做成 Skill 和 SaaS 产品。</text>
-
-  <!-- Bottom Tag Strip -->
-  <text x="48" y="298" fill="#505561" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" letter-spacing="0.6">35397929.github.io   ·   Changsha / Jiangxi, China</text>
-
-  <!-- Right 2x2 Bento Metric Cards -->
-  <g transform="translate(712, 42)">
-    <rect width="212" height="120" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#18181B" stroke-opacity="0.1"/>
-    <text x="20" y="34" fill="#505561" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1">01 / GROWTH</text>
-    <text x="20" y="76" fill="url(#amberGrad)" font-family="Georgia, serif" font-style="italic" font-size="34" font-weight="700">3000<tspan font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-style="normal" font-size="16" fill="#A84A20"> 万+</tspan></text>
-    <text x="20" y="102" fill="#525660" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14">单条视频最高自然播放量</text>
+    <!-- Geometric Origami / Constellation Magpie (喜鹊剪影) Gliding Across Moon -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3; 0,4; 0,-3" dur="4.5s" repeatCount="indefinite"/>
+      <!-- Long Split Magpie Tail -->
+      <polygon points="-92,44 -24,8 -16,17" fill="#1E2028" opacity="0.92"/>
+      <polygon points="-78,56 -22,12 -14,20" fill="#C24B25" opacity="0.82"/>
+      <!-- Sleek Body -->
+      <polygon points="-26,12 24,-10 8,22" fill="#1E2028"/>
+      <!-- Soaring Upper Wing -->
+      <polygon points="-14,2 -36,-56 18,-12" fill="#C24B25" opacity="0.92"/>
+      <polygon points="-4,-2 8,-44 26,-10" fill="#1E2028" opacity="0.85"/>
+      <!-- Head & Beak -->
+      <polygon points="20,-10 38,-18 28,-2" fill="#1E2028"/>
+      <polygon points="36,-17 50,-19 38,-11" fill="#B85928"/>
+      <!-- Constellation Sparkle Nodes -->
+      <circle cx="-92" cy="44" r="2" fill="#B85928"/>
+      <circle cx="-36" cy="-56" r="2.2" fill="#B85928"/>
+      <circle cx="50" cy="-19" r="2" fill="#B85928"/>
+    </g>
   </g>
 
-  <g transform="translate(940, 42)">
-    <rect width="212" height="120" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#18181B" stroke-opacity="0.1"/>
-    <text x="20" y="34" fill="#505561" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1">02 / ENTERPRISE AI</text>
-    <text x="20" y="74" fill="#16171A" font-family="'Noto Serif SC','PingFang SC','Microsoft YaHei',serif" font-size="23" font-weight="700">国网 · 中车产投</text>
-    <text x="20" y="102" fill="#525660" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14">参与企业 AI 内训课程研发</text>
-  </g>
+  <!-- Left Poetic Typography & Identity -->
+  <g transform="translate(64, 62)">
+    <text x="0" y="0" fill="#9E6B1E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="4">✦  Q U E X I A N   ·   C R E A T I V E   S P A C E</text>
 
-  <g transform="translate(712, 178)">
-    <rect width="212" height="120" rx="14" fill="#FFFFFF" fill-opacity="0.94" stroke="#B85024" stroke-opacity="0.32"/>
-    <text x="20" y="34" fill="#A84A20" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">03 / VIDEO SYSTEMS</text>
-    <text x="20" y="76" fill="url(#amberGrad)" font-family="Georgia, serif" font-style="italic" font-size="34" font-weight="700">7<tspan font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-style="normal" font-size="15" fill="#16171A"> 套视频母版</tspan></text>
-    <text x="20" y="102" fill="#525660" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14">逐帧渲染与定时发布</text>
-  </g>
+    <text x="0" y="88" fill="#18191E" font-family="'Noto Serif SC','Songti SC','STSong',Georgia,serif" font-size="68" font-weight="700" letter-spacing="10">鹊弦</text>
+    <text x="176" y="86" fill="url(#goldText)" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="40" font-weight="500" letter-spacing="1.5">Quexian</text>
 
-  <g transform="translate(940, 178)">
-    <rect width="212" height="120" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#18181B" stroke-opacity="0.1"/>
-    <text x="20" y="34" fill="#505561" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1">04 / TESTS PASSED</text>
-    <text x="20" y="76" fill="#16171A" font-family="Georgia, serif" font-style="italic" font-size="34" font-weight="700">196<tspan font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-style="normal" font-size="15" fill="#1F7A54"> 项测试通过</tspan></text>
-    <text x="20" y="102" fill="#525660" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14">弦习 56 · 离线记账 140</text>
+    <!-- Accent Hairline -->
+    <line x1="2" y1="116" x2="96" y2="116" stroke="url(#goldText)" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="108" y1="116" x2="460" y2="116" stroke="#18191E" stroke-opacity="0.12" stroke-width="1"/>
+
+    <text x="2" y="156" fill="#18191E" font-family="'Noto Serif SC','PingFang SC','Microsoft YaHei',serif" font-size="20" font-weight="500" letter-spacing="1.5">以代码拨弦，造顺手且有趣之物。</text>
+    <text x="2" y="186" fill="#565B68" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="15.5" letter-spacing="0.6">Strings, autonomous agents, generative visuals &amp; late-night tinkering.</text>
+
+    <!-- Minimal Vibe Pills -->
+    <g transform="translate(0, 218)">
+      <rect x="0" y="0" width="154" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.88" stroke="#18191E" stroke-opacity="0.12"/>
+      <circle cx="18" cy="16" r="3.8" fill="#C24B25"/>
+      <text x="31" y="20.5" fill="#565B68" font-family="ui-monospace, Consolas, 'PingFang SC', monospace" font-size="12" font-weight="600">Electric Guitar</text>
+
+      <rect x="168" y="0" width="164" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.88" stroke="#18191E" stroke-opacity="0.12"/>
+      <circle cx="186" cy="16" r="3.8" fill="#B85928"/>
+      <text x="199" y="20.5" fill="#565B68" font-family="ui-monospace, Consolas, 'PingFang SC', monospace" font-size="12" font-weight="600">AI Agents &amp; Craft</text>
+
+      <rect x="346" y="0" width="174" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.88" stroke="#18191E" stroke-opacity="0.12"/>
+      <circle cx="364" cy="16" r="3.8" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="377" y="20.5" fill="#565B68" font-family="ui-monospace, Consolas, 'PingFang SC', monospace" font-size="12" font-weight="600">Building &amp; Playing</text>
+    </g>
   </g>
 </svg>
