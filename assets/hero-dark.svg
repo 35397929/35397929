@@ -1,110 +1,137 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="鹊弦 Quexian">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="鹊弦">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07090F"/>
-      <stop offset="55%" stop-color="#0E1320"/>
-      <stop offset="100%" stop-color="#16121E"/>
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#131824"/>
     </linearGradient>
-    <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F7DBA0"/>
-      <stop offset="55%" stop-color="#E3A857"/>
-      <stop offset="100%" stop-color="#E87A4D"/>
-    </linearGradient>
-    <radialGradient id="nebulaR" cx="80%" cy="42%" r="44%">
-      <stop offset="0%" stop-color="#E3A857" stop-opacity="0.20"/>
-      <stop offset="55%" stop-color="#E87A4D" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#E3A857" stop-opacity="0"/>
+    <radialGradient id="warmGlow" cx="80%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#E2B062" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#E2B062" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="nebulaL" cx="16%" cy="20%" r="42%">
-      <stop offset="0%" stop-color="#4F7CAC" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#4F7CAC" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="moonGrad" x1="20%" y1="10%" x2="85%" y2="90%">
-      <stop offset="0%" stop-color="#F9E4B7" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#D99B4E" stop-opacity="0.05"/>
-    </linearGradient>
-    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="#FFFFFF" fill-opacity="0.055"/>
-    </pattern>
   </defs>
 
-  <rect width="1200" height="380" rx="22" fill="url(#bg)"/>
-  <rect width="1200" height="380" rx="22" fill="url(#dots)"/>
-  <rect width="1200" height="380" rx="22" fill="url(#nebulaR)"/>
-  <rect width="1200" height="380" rx="22" fill="url(#nebulaL)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="21.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+  <rect width="1200" height="350" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="350" rx="20" fill="url(#warmGlow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="348.5" rx="19.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
 
-  <circle cx="88" cy="48" r="1.3" fill="#F7DBA0" opacity="0.55"/>
-  <circle cx="210" cy="72" r="1.0" fill="#F7DBA0" opacity="0.35"/>
-  <circle cx="390" cy="44" r="1.5" fill="#F7DBA0" opacity="0.50"/>
-  <circle cx="520" cy="88" r="1.1" fill="#F7DBA0" opacity="0.30"/>
-  <circle cx="640" cy="52" r="1.6" fill="#F7DBA0" opacity="0.55"/>
-  <circle cx="745" cy="112" r="1.2" fill="#F7DBA0" opacity="0.40"/>
-  <circle cx="810" cy="46" r="1.8" fill="#F7DBA0" opacity="0.60"/>
-  <circle cx="1085" cy="58" r="1.4" fill="#F7DBA0" opacity="0.45"/>
-  <circle cx="1140" cy="128" r="1.1" fill="#F7DBA0" opacity="0.35"/>
-  <circle cx="690" cy="210" r="1.3" fill="#F7DBA0" opacity="0.40"/>
-  <circle cx="1060" cy="275" r="1.5" fill="#F7DBA0" opacity="0.48"/>
-  <circle cx="585" cy="156" r="1.0" fill="#F7DBA0" opacity="0.32"/>
+  <line x1="0" y1="304" x2="1200" y2="278" stroke="#E2B062" stroke-opacity="0.08" stroke-width="0.70"/>
+  <line x1="0" y1="313" x2="1200" y2="288" stroke="#E2B062" stroke-opacity="0.11" stroke-width="0.82"/>
+  <line x1="0" y1="322" x2="1200" y2="298" stroke="#E2B062" stroke-opacity="0.14" stroke-width="0.94"/>
+  <line x1="0" y1="331" x2="1200" y2="308" stroke="#E2B062" stroke-opacity="0.17" stroke-width="1.06"/>
+  <line x1="0" y1="340" x2="1200" y2="318" stroke="#E2B062" stroke-opacity="0.20" stroke-width="1.18"/>
+  <line x1="0" y1="349" x2="1200" y2="328" stroke="#E2B062" stroke-opacity="0.23" stroke-width="1.30"/>
 
-  <path d="M 0 296 C 380 278, 820 276, 1200 262" fill="none" stroke="#E5B563" stroke-opacity="0.14" stroke-width="0.80"/>
-  <path d="M 0 307 C 380 297, 820 283, 1200 275" fill="none" stroke="#E5B563" stroke-opacity="0.20" stroke-width="0.96"/>
-  <path d="M 0 318 C 380 300, 820 302, 1200 288" fill="none" stroke="#E5B563" stroke-opacity="0.25" stroke-width="1.12"/>
-  <path d="M 0 329 C 380 319, 820 309, 1200 301" fill="none" stroke="#E5B563" stroke-opacity="0.31" stroke-width="1.28"/>
-  <path d="M 0 340 C 380 322, 820 328, 1200 314" fill="none" stroke="#E5B563" stroke-opacity="0.36" stroke-width="1.44"/>
-  <path d="M 0 351 C 380 341, 820 335, 1200 327" fill="none" stroke="#E5B563" stroke-opacity="0.42" stroke-width="1.60"/>
-
-  <!-- Right Celestial Soundhole & Origami Magpie (100% Crisp Static Vector) -->
-  <g transform="translate(945, 174)">
-    <circle cx="0" cy="0" r="134" fill="none" stroke="#E5B563" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 9"/>
-    <circle cx="0" cy="-134" r="3" fill="#F7DBA0"/>
-    <circle cx="134" cy="0" r="2.2" fill="#E87A4D"/>
-    <circle cx="0" cy="0" r="106" fill="none" stroke="#E5B563" stroke-opacity="0.30" stroke-width="1.2" stroke-dasharray="48 14 12 14"/>
-    <circle cx="0" cy="0" r="78" fill="url(#moonGrad)" stroke="#E5B563" stroke-opacity="0.32" stroke-width="1"/>
-    <line x1="-22" y1="-74" x2="-22" y2="74" stroke="#E5B563" stroke-opacity="0.18" stroke-width="0.9"/>
-    <line x1="-8" y1="-77" x2="-8" y2="77" stroke="#E5B563" stroke-opacity="0.22" stroke-width="0.9"/>
-    <line x1="6" y1="-77" x2="6" y2="77" stroke="#E5B563" stroke-opacity="0.22" stroke-width="0.9"/>
-    <line x1="20" y1="-74" x2="20" y2="74" stroke="#E5B563" stroke-opacity="0.18" stroke-width="0.9"/>
-
-    <g>
-      <polygon points="-92,44 -24,8 -16,17" fill="#F5F2EA" opacity="0.92"/>
-      <polygon points="-78,56 -22,12 -14,20" fill="#E5B563" opacity="0.82"/>
-      <polygon points="-26,12 24,-10 8,22" fill="#F5F2EA"/>
-      <polygon points="-14,2 -36,-56 18,-12" fill="#E5B563" opacity="0.92"/>
-      <polygon points="-4,-2 8,-44 26,-10" fill="#F5F2EA" opacity="0.85"/>
-      <polygon points="20,-10 38,-18 28,-2" fill="#F5F2EA"/>
-      <polygon points="36,-17 50,-19 38,-11" fill="#F7DBA0"/>
-      <circle cx="-92" cy="44" r="2" fill="#F7DBA0"/>
-      <circle cx="-36" cy="-56" r="2.2" fill="#F7DBA0"/>
-      <circle cx="50" cy="-19" r="2" fill="#F7DBA0"/>
+  <!-- Left: Clean Pure Chinese Typography -->
+  <g transform="translate(72, 86)">
+    <!-- Cinnabar Seal + Name -->
+    <text x="0" y="64" fill="#F4F1EA" font-family="'Noto Serif SC','Songti SC','STSong','SimSun',serif" font-size="68" font-weight="700" letter-spacing="8">鹊弦</text>
+    <g transform="translate(174, 18)">
+      <rect x="0" y="0" width="24" height="24" rx="4" fill="#D96B43" opacity="0.90"/>
+      <rect x="2.2" y="2.2" width="19.6" height="19.6" rx="2.5" fill="none" stroke="#FAF8F3" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="12" y="16.8" text-anchor="middle" fill="#FAF8F3" font-family="'Noto Serif SC','Songti SC',serif" font-size="12.5" font-weight="700">记</text>
     </g>
+
+    <line x1="2" y1="96" x2="76" y2="96" stroke="#D96B43" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="88" y1="96" x2="460" y2="96" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+
+    <text x="2" y="138" fill="#F4F1EA" font-family="'Noto Serif SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="19.5" font-weight="500" letter-spacing="0.8">白天打磨智能体与音视频系统，夜里练琴听摇滚。</text>
+
+    <text x="2" y="178" fill="#737C8F" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14.5" letter-spacing="1.2">智能体工程   ·   音视频舞台渲染   ·   全栈应用   ·   电吉他</text>
   </g>
 
-  <!-- Left Typography -->
-  <g transform="translate(64, 62)">
-    <text x="0" y="0" fill="#E3A857" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="4">✦  Q U E X I A N   ·   A R C H I T E C T U R E   &amp;   C R A F T</text>
+  <!-- Right: Unmistakable Classic Double-Cutaway Electric Guitar & Pick -->
+  <g transform="translate(958, 175)">
+    <!-- Warm Minimalist Backdrop Disc -->
+    <circle cx="0" cy="0" r="118" fill="#1A2030" fill-opacity="0.65" stroke="#E2B062" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="92" fill="none" stroke="#E2B062" stroke-opacity="0.22" stroke-width="1"/>
 
-    <text x="0" y="88" fill="#F5F2EA" font-family="'Noto Serif SC','Songti SC','STSong',Georgia,serif" font-size="68" font-weight="700" letter-spacing="10">鹊弦</text>
-    <text x="176" y="86" fill="url(#goldText)" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="40" font-weight="500" letter-spacing="1.5">Quexian</text>
+    <!-- Tilted Electric Guitar -->
+    <g transform="translate(-8, 10) rotate(32) scale(0.92)">
+      <!-- Guitar Body Shadow -->
+      <path d="M -13 6 C -22 6, -28 -8, -34 -22 C -39 -33, -53 -30, -53 -15 C -53 4, -40 22, -42 38 C -44 54, -69 66, -69 91 C -69 116, -40 128, 0 128 C 40 128, 69 116, 69 91 C 69 66, 44 54, 42 38 C 40 24, 50 12, 49 -2 C 48 -14, 35 -15, 30 -4 C 25 6, 20 12, 13 12 Z"
+            transform="translate(4, 6)" fill="#000000" opacity="0.32"/>
 
-    <line x1="2" y1="116" x2="96" y2="116" stroke="url(#goldText)" stroke-width="2.2" stroke-linecap="round"/>
-    <line x1="108" y1="116" x2="480" y2="116" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
+      <!-- Classic Double-Cutaway Body -->
+      <path d="M -13 6 C -22 6, -28 -8, -34 -22 C -39 -33, -53 -30, -53 -15 C -53 4, -40 22, -42 38 C -44 54, -69 66, -69 91 C -69 116, -40 128, 0 128 C 40 128, 69 116, 69 91 C 69 66, 44 54, 42 38 C 40 24, 50 12, 49 -2 C 48 -14, 35 -15, 30 -4 C 25 6, 20 12, 13 12 Z"
+            fill="#C85A32" stroke="#F3C39A" stroke-opacity="0.45" stroke-width="1.4"/>
 
-    <text x="2" y="156" fill="#F5F2EA" font-family="'Noto Serif SC','PingFang SC','Microsoft YaHei',serif" font-size="20" font-weight="500" letter-spacing="1.2">以代码拨弦，构建可落地的智能体与全栈系统。</text>
-    <text x="2" y="186" fill="#9BA3B5" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="15.5" letter-spacing="0.5">Autonomous Agents  ·  Deterministic Media Engines  ·  Full-Stack AI Systems</text>
+      <!-- Subtle Body Contour Highlight -->
+      <path d="M -46 72 C -54 86, -46 108, -20 116" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.2" stroke-linecap="round"/>
 
-    <g transform="translate(0, 218)">
-      <rect x="0" y="0" width="166" height="32" rx="16" fill="#121724" fill-opacity="0.86" stroke="#FFFFFF" stroke-opacity="0.11"/>
-      <circle cx="18" cy="16" r="3.8" fill="#F7DBA0"/>
-      <text x="31" y="20.5" fill="#9BA3B5" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600">Agent Engineering</text>
+      <!-- Cream Pickguard -->
+      <path d="M -13 12 C -24 12, -33 -4, -39 -12 C -43 -4, -34 18, -35 38 C -36 56, -44 74, -32 92 C -20 108, 18 112, 34 98 C 46 88, 42 66, 34 46 C 28 30, 34 14, 38 4 C 31 6, 22 15, 13 15 Z"
+            fill="#F5EFE4" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="0.9"/>
 
-      <rect x="180" y="0" width="164" height="32" rx="16" fill="#121724" fill-opacity="0.86" stroke="#FFFFFF" stroke-opacity="0.11"/>
-      <circle cx="198" cy="16" r="3.8" fill="#E87A4D"/>
-      <text x="211" y="20.5" fill="#9BA3B5" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600">Full-Stack &amp; SaaS</text>
+      <!-- Headstock & Tuners -->
+            <circle cx="-14.5" cy="-136.0" r="2.1" fill="#D8DEE9"/>
+      <circle cx="-14.1" cy="-142.2" r="2.1" fill="#D8DEE9"/>
+      <circle cx="-13.7" cy="-148.4" r="2.1" fill="#D8DEE9"/>
+      <circle cx="-13.3" cy="-154.6" r="2.1" fill="#D8DEE9"/>
+      <circle cx="-12.9" cy="-160.8" r="2.1" fill="#D8DEE9"/>
+      <circle cx="-12.5" cy="-167.0" r="2.1" fill="#D8DEE9"/>
+      <path d="M -9.5 -126 L -11.5 -166 C -11.5 -176, -2 -181, 6 -176 C 14 -171, 17 -159, 12 -149 C 8 -141, 9.5 -134, 9.5 -126 Z"
+            fill="#D9A96A" stroke="#F3C39A" stroke-opacity="0.35" stroke-width="1"/>
 
-      <rect x="358" y="0" width="160" height="32" rx="16" fill="#121724" fill-opacity="0.86" stroke="#FFFFFF" stroke-opacity="0.11"/>
-      <circle cx="376" cy="16" r="3.8" fill="#34D399"/>
-      <text x="389" y="20.5" fill="#9BA3B5" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600">Electric Guitar</text>
+      <!-- Fretboard & Frets -->
+      <polygon points="-9.5,-126 9.5,-126 12.5,14 -12.5,14" fill="#2A211D"/>
+      <rect x="-9.5" y="-128" width="19" height="2.6" fill="#F5EFE4"/>
+      <line x1="-10.5" y1="-116" x2="10.5" y2="-116" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="-103" x2="10.5" y2="-103" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="-91" x2="10.5" y2="-91" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="-80" x2="10.5" y2="-80" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="-70" x2="10.5" y2="-70" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="-60" x2="10.5" y2="-60" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="-51" x2="10.5" y2="-51" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="-42" x2="10.5" y2="-42" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="-34" x2="10.5" y2="-34" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="-26" x2="10.5" y2="-26" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="-19" x2="10.5" y2="-19" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="-12" x2="10.5" y2="-12" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="-5" x2="10.5" y2="-5" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="2" x2="10.5" y2="2" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <line x1="-10.5" y1="8" x2="10.5" y2="8" stroke="#C8C2B8" stroke-opacity="0.55" stroke-width="0.9"/>
+      <!-- Inlay Dots -->
+      <circle cx="0" cy="-97" r="1.4" fill="#F5EFE4" opacity="0.8"/>
+      <circle cx="0" cy="-75" r="1.4" fill="#F5EFE4" opacity="0.8"/>
+      <circle cx="0" cy="-55.5" r="1.4" fill="#F5EFE4" opacity="0.8"/>
+      <circle cx="0" cy="-38" r="1.4" fill="#F5EFE4" opacity="0.8"/>
+      <circle cx="-3.5" cy="-15.5" r="1.3" fill="#F5EFE4" opacity="0.8"/>
+      <circle cx="3.5" cy="-15.5" r="1.3" fill="#F5EFE4" opacity="0.8"/>
+
+      <!-- 3 Single-Coil Pickups with Pole Pieces -->
+      <rect x="-17" y="25" width="34" height="7.5" rx="3.75" fill="#1D2026"/>
+      <circle cx="-11" cy="28.75" r="1" fill="#C8CED8"/><circle cx="-6.6" cy="28.75" r="1" fill="#C8CED8"/><circle cx="-2.2" cy="28.75" r="1" fill="#C8CED8"/><circle cx="2.2" cy="28.75" r="1" fill="#C8CED8"/><circle cx="6.6" cy="28.75" r="1" fill="#C8CED8"/><circle cx="11" cy="28.75" r="1" fill="#C8CED8"/>
+      <rect x="-17" y="44" width="34" height="7.5" rx="3.75" fill="#1D2026"/>
+      <circle cx="-11" cy="47.75" r="1" fill="#C8CED8"/><circle cx="-6.6" cy="47.75" r="1" fill="#C8CED8"/><circle cx="-2.2" cy="47.75" r="1" fill="#C8CED8"/><circle cx="2.2" cy="47.75" r="1" fill="#C8CED8"/><circle cx="6.6" cy="47.75" r="1" fill="#C8CED8"/><circle cx="11" cy="47.75" r="1" fill="#C8CED8"/>
+      <g transform="translate(0, 64) rotate(9)">
+        <rect x="-17" y="-3.75" width="34" height="7.5" rx="3.75" fill="#1D2026"/>
+        <circle cx="-11" cy="0" r="1" fill="#C8CED8"/><circle cx="-6.6" cy="0" r="1" fill="#C8CED8"/><circle cx="-2.2" cy="0" r="1" fill="#C8CED8"/><circle cx="2.2" cy="0" r="1" fill="#C8CED8"/><circle cx="6.6" cy="0" r="1" fill="#C8CED8"/><circle cx="11" cy="0" r="1" fill="#C8CED8"/>
+      </g>
+
+      <!-- Bridge & Tremolo Arm -->
+      <rect x="-17" y="84" width="34" height="12" rx="2.5" fill="#D8DEE9"/>
+      <path d="M 15 90 L 31 66" fill="none" stroke="#D8DEE9" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="31" cy="66" r="2.3" fill="#F5EFE4" stroke="#D8DEE9" stroke-width="0.8"/>
+
+      <!-- Volume & Tone Knobs -->
+      <circle cx="24" cy="78" r="3.2" fill="#E2B062" opacity="0.9"/>
+      <circle cx="29" cy="88" r="3.2" fill="#E2B062" opacity="0.9"/>
+      <circle cx="22" cy="98" r="3.2" fill="#E2B062" opacity="0.9"/>
+
+      <!-- 6 Strings -->
+      <line x1="-7.5" y1="-126" x2="-10.0" y2="92" stroke="#ECEFF4" stroke-opacity="0.82" stroke-width="0.55"/>
+      <line x1="-4.5" y1="-126" x2="-6.0" y2="92" stroke="#ECEFF4" stroke-opacity="0.82" stroke-width="0.65"/>
+      <line x1="-1.5" y1="-126" x2="-2.0" y2="92" stroke="#ECEFF4" stroke-opacity="0.82" stroke-width="0.75"/>
+      <line x1="1.5" y1="-126" x2="2.0" y2="92" stroke="#ECEFF4" stroke-opacity="0.82" stroke-width="0.85"/>
+      <line x1="4.5" y1="-126" x2="6.0" y2="92" stroke="#ECEFF4" stroke-opacity="0.82" stroke-width="0.95"/>
+      <line x1="7.5" y1="-126" x2="10.0" y2="92" stroke="#ECEFF4" stroke-opacity="0.82" stroke-width="1.05"/>
+    </g>
+
+    <!-- Classic Guitar Pick Accent (Bottom Right) -->
+    <g transform="translate(76, 62) rotate(-18)">
+      <path d="M 0 -17 C 12 -17, 17 -8, 13 4 C 10 13, 4 19, 0 21 C -4 19, -10 13, -13 4 C -17 -8, -12 -17, 0 -17 Z"
+            fill="#E2B062" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="0" cy="-3" r="3.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
     </g>
   </g>
 </svg>
