@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 228" width="1200" height="228" role="img" aria-label="Agent 编排、全栈应用、音视频与硬件">
+  <rect width="1200" height="228" rx="18" fill="#101319" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
+
+  <!-- Column 1 -->
+  <g transform="translate(28, 24)">
+    <rect width="364" height="180" rx="14" fill="#161A22" stroke="#E5B563" stroke-opacity="0.22"/>
+    <text x="22" y="34" fill="#E5B563" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">FIELD 01 · AGENTS</text>
+    <text x="22" y="66" fill="#F7F4EB" font-family="'Noto Serif SC','PingFang SC','Microsoft YaHei',serif" font-size="19" font-weight="700">Agent 编排与 Skill 开发</text>
+    <text x="22" y="98" fill="#AEB4C0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">用 SKILL.md 定义输入、输出和验收条件</text>
+    <text x="22" y="124" fill="#AEB4C0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">Swarm 四路并行调度与跨平台发布</text>
+    <text x="22" y="150" fill="#AEB4C0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">MCP 本地知识库与视频时间戳检索</text>
+  </g>
+
+  <!-- Column 2 -->
+  <g transform="translate(418, 24)">
+    <rect width="364" height="180" rx="14" fill="#161A22" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="22" y="34" fill="#6EE7B7" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">FIELD 02 · FULL STACK</text>
+    <text x="22" y="66" fill="#F7F4EB" font-family="'Noto Serif SC','PingFang SC','Microsoft YaHei',serif" font-size="19" font-weight="700">全栈应用与离线数据</text>
+    <text x="22" y="98" fill="#AEB4C0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">Next.js · Astro · TypeScript · FastAPI</text>
+    <text x="22" y="124" fill="#AEB4C0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">Supabase RPC 卡密核销与 API 代理</text>
+    <text x="22" y="150" fill="#AEB4C0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">SQLite · D1 · Obsidian 双向同步</text>
+  </g>
+
+  <!-- Column 3 -->
+  <g transform="translate(808, 24)">
+    <rect width="364" height="180" rx="14" fill="#161A22" stroke="#D95B38" stroke-opacity="0.25"/>
+    <text x="22" y="34" fill="#F59E84" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">FIELD 03 · MEDIA + IOT</text>
+    <text x="22" y="66" fill="#F7F4EB" font-family="'Noto Serif SC','PingFang SC','Microsoft YaHei',serif" font-size="19" font-weight="700">音视频处理与硬件交互</text>
+    <text x="22" y="98" fill="#AEB4C0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">用 __seek(t) 逐帧控制画面</text>
+    <text x="22" y="124" fill="#AEB4C0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">Whisper 语音对齐与 FFmpeg 混音</text>
+    <text x="22" y="150" fill="#AEB4C0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">ESP32-S3 离线唤醒与六态灯光反馈</text>
+  </g>
+</svg>

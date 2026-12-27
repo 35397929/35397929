@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="欧阳宇豪 Quexian - Agent 应用开发与全栈 AI 应用工程师">
+  <defs>
+    <linearGradient id="bgL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F3"/>
+      <stop offset="60%" stop-color="#F4EFE4"/>
+      <stop offset="100%" stop-color="#EFE8DA"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B85024"/>
+      <stop offset="100%" stop-color="#A8741A"/>
+    </linearGradient>
+    <pattern id="gridL" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#18181B" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="20" fill="url(#bgL)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#gridL)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="19.25" fill="none" stroke="#18181B" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Top Status Pill -->
+  <rect x="48" y="38" width="336" height="30" rx="15" fill="#E6F5EE" stroke="#1F7A54" stroke-opacity="0.3"/>
+  <circle cx="66" cy="53" r="4.5" fill="#1F7A54">
+  </circle>
+  <text x="80" y="58" fill="#14593C" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8">OPEN TO AGENT &amp; AI ENGINEERING ROLES</text>
+
+  <!-- Cinnabar Seal -->
+  <rect x="398" y="38" width="96" height="30" rx="6" fill="#FCEEE9" stroke="#C04524" stroke-opacity="0.5"/>
+  <text x="446" y="57" text-anchor="middle" fill="#AC2E12" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">独立开发</text>
+
+  <!-- Main Name & Role -->
+  <text x="48" y="128" fill="#16171A" font-family="'Noto Serif SC','Songti SC','PingFang SC','Microsoft YaHei',serif" font-size="46" font-weight="700" letter-spacing="1">欧阳宇豪</text>
+  <text x="252" y="126" fill="url(#amberGrad)" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="30" font-weight="600">/ Quexian</text>
+
+  <text x="48" y="168" fill="#A84A20" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="1.2">Agent 应用开发工程师  ·  全栈 AI Builder</text>
+
+  <!-- Editorial Divider -->
+  <line x1="48" y1="190" x2="640" y2="190" stroke="#18181B" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Narrative Bio -->
+  <text x="48" y="224" fill="#464A54" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif" font-size="17">从单条播放 <tspan fill="#16171A" font-weight="700">3000 万+</tspan> 的短视频，到 <tspan fill="#16171A" font-weight="700">国家电网、中车产投</tspan> 的 AI 内训，</text>
+  <text x="48" y="252" fill="#464A54" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif" font-size="17">我用 <tspan fill="#A84A20" font-weight="700">TypeScript 和 Python</tspan> 把现场反复遇到的问题做成 Skill 和 SaaS 产品。</text>
+
+  <!-- Bottom Tag Strip -->
+  <text x="48" y="298" fill="#505561" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" letter-spacing="0.6">35397929.github.io   ·   Changsha / Jiangxi, China</text>
+
+  <!-- Right 2x2 Bento Metric Cards -->
+  <g transform="translate(712, 42)">
+    <rect width="212" height="120" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#18181B" stroke-opacity="0.1"/>
+    <text x="20" y="34" fill="#505561" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1">01 / GROWTH</text>
+    <text x="20" y="76" fill="url(#amberGrad)" font-family="Georgia, serif" font-style="italic" font-size="34" font-weight="700">3000<tspan font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-style="normal" font-size="16" fill="#A84A20"> 万+</tspan></text>
+    <text x="20" y="102" fill="#525660" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14">单条视频最高自然播放量</text>
+  </g>
+
+  <g transform="translate(940, 42)">
+    <rect width="212" height="120" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#18181B" stroke-opacity="0.1"/>
+    <text x="20" y="34" fill="#505561" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1">02 / ENTERPRISE AI</text>
+    <text x="20" y="74" fill="#16171A" font-family="'Noto Serif SC','PingFang SC','Microsoft YaHei',serif" font-size="23" font-weight="700">国网 · 中车产投</text>
+    <text x="20" y="102" fill="#525660" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14">参与企业 AI 内训课程研发</text>
+  </g>
+
+  <g transform="translate(712, 178)">
+    <rect width="212" height="120" rx="14" fill="#FFFFFF" fill-opacity="0.94" stroke="#B85024" stroke-opacity="0.32"/>
+    <text x="20" y="34" fill="#A84A20" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">03 / VIDEO SYSTEMS</text>
+    <text x="20" y="76" fill="url(#amberGrad)" font-family="Georgia, serif" font-style="italic" font-size="34" font-weight="700">7<tspan font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-style="normal" font-size="15" fill="#16171A"> 套视频母版</tspan></text>
+    <text x="20" y="102" fill="#525660" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14">逐帧渲染与定时发布</text>
+  </g>
+
+  <g transform="translate(940, 178)">
+    <rect width="212" height="120" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#18181B" stroke-opacity="0.1"/>
+    <text x="20" y="34" fill="#505561" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1">04 / TESTS PASSED</text>
+    <text x="20" y="76" fill="#16171A" font-family="Georgia, serif" font-style="italic" font-size="34" font-weight="700">196<tspan font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-style="normal" font-size="15" fill="#1F7A54"> 项测试通过</tspan></text>
+    <text x="20" y="102" fill="#525660" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14">弦习 56 · 离线记账 140</text>
+  </g>
+</svg>
